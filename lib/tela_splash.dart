@@ -1,21 +1,22 @@
 import 'package:flutter/material.dart';
-import 'login_screen.dart';
+import 'tela_login.dart';
 
-class SplashScreen extends StatefulWidget {
-  const SplashScreen({super.key});
+class TelaSplash extends StatefulWidget {
+  const TelaSplash({super.key});
 
   @override
-  State<SplashScreen> createState() => _SplashScreenState();
+  State<TelaSplash> createState() => _TelaSplashState();
 }
 
-class _SplashScreenState extends State<SplashScreen> {
+class _TelaSplashState extends State<TelaSplash> {
   @override
   void initState() {
     super.initState();
+    // Aguarda 3 segundos antes de ir para a tela de login
     Future.delayed(const Duration(seconds: 3), () {
       Navigator.pushReplacement(
         context,
-        MaterialPageRoute(builder: (context) => const LoginScreen()),
+        MaterialPageRoute(builder: (context) => const TelaLogin()),
       );
     });
   }
